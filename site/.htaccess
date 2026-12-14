@@ -7,6 +7,9 @@ AddType application/manifest+json .webmanifest
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
+    # Needed on shared hosts where the (sub)domain maps to a subfolder; without it
+    # the internal rewrite to index.php loops and Apache answers 500.
+    RewriteBase /
 
     # Pass the Authorization header to PHP on CGI/FastCGI hosts (needed by /stats).
     RewriteCond %{HTTP:Authorization} .
@@ -23,7 +26,7 @@ AddType application/manifest+json .webmanifest
     RewriteRule ^(assets/|favicon\.ico$|site\.webmanifest$) - [L]
 
     # Everything else goes through the front controller (rendered + logged).
-    RewriteRule ^ index.php [L,QSA]
+    RewriteRule ^ /index.php [L,QSA]
 </IfModule>
 
 <IfModule !mod_rewrite.c>
