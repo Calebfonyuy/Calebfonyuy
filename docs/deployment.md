@@ -1,6 +1,7 @@
 # Portfolio site: deployment and editing
 
 The site is plain PHP. Each page is generated from the JSON files in `site/data/` when it's requested, so:
+
 - there is **no build step**;
 - edits to the JSON files take effect **immediately**, including edits made directly on the host;
 - every page is full HTML, readable by search engines, scrapers and AI agents without JavaScript.
@@ -29,6 +30,7 @@ site/                     ← upload the CONTENTS of this folder into public_htm
    ```sh
    cd site && composer install --no-dev
    ```
+
    This creates `site/vendor/`, which must be uploaded.
 2. **Create `site/private/.env`** from `site/private/.env.example`:
    - Fill in the SMTP settings (`MAIL_HOST` etc.). If you leave `MAIL_HOST` empty, the host's built-in `mail()` is used instead.
@@ -37,6 +39,7 @@ site/                     ← upload the CONTENTS of this folder into public_htm
      ```sh
      php -r 'echo password_hash("choose-a-password", PASSWORD_DEFAULT), "\n";'
      ```
+
      Paste it inside **single quotes**.
 3. **Check the data:**
    ```sh
@@ -64,20 +67,21 @@ After code changes, upload `app/`, `assets/`, `index.php` and `.htaccess`. Uploa
 
 Each page reads one file in `data/`:
 
-| Page | File | Notes |
-|------|------|-------|
-| Home, Contact | `profile.json` | name, title, affiliation, location, email, photo, summary (used as the meta description and in `llms.txt`), bio, socials |
-| Teaching | `teaching.json` | `title`, `institution`, `location`, `date`, `description` |
-| Publications | `publications.json` | `title`, `authors` (list), `venue`, `year`, `url`, optional `abstract` |
-| Presentations | `presentations.json` | `title`, `event`, `location`, `date`, `url`, `description` |
-| Education | `education.json` | `degree`, `institution`, `location`, `start`, `end` |
-| Professional Experience | `experience.json` | `title`, `organization`, `location`, `employment_type`, `start`, `end`, `description`, `details` (list of `{label, value}`) |
-| Technical Skills | `skills.json` | `skills` (`name`, `level` 1–5) and `certifications` (`name`, `issuer`, `description`, `url`) |
-| Service | `service.json` | `title`, `role`, `location`, `url`, `start`/`end` or `date` |
-| Projects | `projects.json` | `name`, `start`, `end`, `technologies` (list), `description`, `tasks` (list), optional `url` |
-| Photography | `gallery.json` | `url`, `title`, `alt` (describes the photo for screen readers), optional `caption` |
+| Page                    | File                   | Notes                                                                                                                                         |
+| ----------------------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Home, Contact           | `profile.json`       | name, title, affiliation, location, email, photo, summary (used as the meta description and in `llms.txt`), bio, socials                    |
+| Teaching                | `teaching.json`      | `title`, `institution`, `location`, `date`, `description`                                                                           |
+| Publications            | `publications.json`  | `title`, `authors` (list), `venue`, `year`, `url`, optional `abstract`                                                            |
+| Presentations           | `presentations.json` | `title`, `event`, `location`, `date`, `url`, `description`                                                                        |
+| Education               | `education.json`     | `degree`, `institution`, `location`, `start`, `end`                                                                                 |
+| Professional Experience | `experience.json`    | `title`, `organization`, `location`, `employment_type`, `start`, `end`, `description`, `details` (list of `{label, value}`) |
+| Technical Skills        | `skills.json`        | `skills` (`name`, `level` 1–5) and `certifications` (`name`, `issuer`, `description`, `url`)                                 |
+| Service                 | `service.json`       | `title`, `role`, `location`, `url`, `start`/`end` or `date`                                                                     |
+| Projects                | `projects.json`      | `name`, `start`, `end`, `technologies` (list), `description`, `tasks` (list), optional `url`                                    |
+| Photography             | `gallery.json`       | `url`, `title`, `alt` (describes the photo for screen readers), optional `caption`                                                    |
 
 **Rules:**
+
 - **Order:** entries appear in the order they're written in the file (newest first by convention).
 - **Dates:** `YYYY`, `YYYY-MM` or `YYYY-MM-DD`. Use `"end": "present"` for something ongoing. To show free text instead, add `"date_text": "Spring 2025"`.
 - **Email:** the email in `profile.json` is always shown in the obfuscated form `name (at) domain (dot) com` on pages and in the API.
@@ -85,14 +89,14 @@ Each page reads one file in `data/`:
 
 ## Outputs for agents and scrapers
 
-| URL | What |
-|-----|------|
-| `/<page>` | Full HTML with schema.org JSON-LD (`Person`, `ScholarlyArticle`, `ImageGallery`) |
-| `/<page>.md`, `/index.md` | Markdown version of each page. Sending `Accept: text/markdown` to `/<page>` also returns Markdown. |
-| `/llms.txt`, `/llms-full.txt` | Guide for language models / the whole CV in one Markdown file |
-| `/cv.json` | Full CV in [JSON Resume](https://jsonresume.org) format |
-| `/api/index.json`, `/api/<name>.json` | Raw data. The old API paths (`/api/experience` etc.) still work. CORS is open. |
-| `/sitemap.xml`, `/robots.txt` | Everything allowed, except `/stats` |
+| URL                                       | What                                                                                                   |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| `/<page>`                               | Full HTML with schema.org JSON-LD (`Person`, `ScholarlyArticle`, `ImageGallery`)                 |
+| `/<page>.md`, `/index.md`             | Markdown version of each page. Sending `Accept: text/markdown` to `/<page>` also returns Markdown. |
+| `/llms.txt`, `/llms-full.txt`         | Guide for language models / the whole CV in one Markdown file                                          |
+| `/cv.json`                              | Full CV in [JSON Resume](https://jsonresume.org) format                                                 |
+| `/api/index.json`, `/api/<name>.json` | Raw data. The old API paths (`/api/experience` etc.) still work. CORS is open.                       |
+| `/sitemap.xml`, `/robots.txt`         | Everything allowed, except `/stats`                                                                  |
 
 ## Access logging
 
@@ -104,25 +108,27 @@ Each page reads one file in `data/`:
 ```
 
 **Fields:**
+
 - `class` is one of:
 
-  | Class | Meaning |
-  |-------|---------|
-  | `human` | A normal browser |
-  | `ai-agent` | Live fetch on behalf of a user (ChatGPT-User, Claude-User, …) |
+  | Class          | Meaning                                                             |
+  | -------------- | ------------------------------------------------------------------- |
+  | `human`      | A normal browser                                                    |
+  | `ai-agent`   | Live fetch on behalf of a user (ChatGPT-User, Claude-User, …)      |
   | `ai-crawler` | AI training or index crawler (GPTBot, ClaudeBot, PerplexityBot, …) |
-  | `search-bot` | Search engine crawler |
-  | `social` | Link preview fetcher |
-  | `seo-bot` | SEO crawler |
-  | `monitor` | Uptime monitor |
-  | `tool` | curl, python-requests, … |
-  | `other-bot` | Something that looks like a bot but isn't on the list |
-  | `unknown` | Anything else |
+  | `search-bot` | Search engine crawler                                               |
+  | `social`     | Link preview fetcher                                                |
+  | `seo-bot`    | SEO crawler                                                         |
+  | `monitor`    | Uptime monitor                                                      |
+  | `tool`       | curl, python-requests, …                                           |
+  | `other-bot`  | Something that looks like a bot but isn't on the list               |
+  | `unknown`    | Anything else                                                       |
 
   The rules live in `app/lib/ClientClassifier.php`. Add new bots there.
 - `event` is added for contact form submissions: `contact:sent`, `contact:invalid`, `contact:rate-limited`, `contact:spam-honeypot`, ….
 
 **Privacy (GDPR / CNIL):**
+
 - No cookies are set.
 - Raw IP addresses are never stored. `ip` keeps only the network part (IPv4 /24, e.g. `203.0.113.0`; IPv6 /48), enough to see the network or ISP but not the individual device. `visitor` is a hash of the full IP and user agent with a salt that is replaced, and the old one deleted, every day. Visitors can be counted per day but not followed across days.
 - Referrers are stored without their query string.
@@ -131,6 +137,7 @@ Each page reads one file in `data/`:
 Housekeeping runs automatically once a day, triggered by the first request; no cron job is needed.
 
 **Viewing:**
+
 - `/stats` (Basic auth) shows, per month:
   - totals by client type;
   - a per-day table;
