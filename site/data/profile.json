@@ -1,0 +1,20 @@
+{
+    "name": "Caleb Fonyuy-Asheri",
+    "title": "Systems and Virtualization Engineer, PhD",
+    "affiliation": "INRIA Research Center - University of Rennes, France",
+    "location": "Rennes, France",
+    "email": "fonyuyca@gmail.com",
+    "photo": "/assets/img/caleb.png",
+    "summary": "Systems and virtualization engineer and researcher, with deep expertise in operating systems and x86 virtualization at the hypervisor level, backed by hands-on experience with cloud-native and DevOps tooling.",
+    "bio": "I am a systems and virtualization engineer finishing a PhD at INRIA and the University of Rennes, where I research live migration of virtual machines across heterogeneous processors. My work sits at the interface between processors and hypervisors (ISA, CPUID, MSRs) on Xen and Linux, and I automate my infrastructure with Bash and Ansible. Before my PhD I led technical teams and built and deployed backend systems in Cameroon. I enjoy building, maintaining, automating and optimising information systems, and I run a personal homelab to experiment with Kubernetes, Proxmox and observability tooling. I work in English (native) and French (professional proficiency).",
+    "socials": [
+        {
+            "name": "GitHub",
+            "url": "https://github.com/Calebfonyuy"
+        },
+        {
+            "name": "LinkedIn",
+            "url": "https://www.linkedin.com/in/caleb-fonyuy-asheri-suuynyuy-1b0a66177/"
+        }
+    ]
+}

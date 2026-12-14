@@ -1,0 +1,150 @@
+{
+    "skills": [
+        {
+            "name": "Linux (internals, processor/hypervisor interfaces)",
+            "level": 5
+        },
+        {
+            "name": "Xen",
+            "level": 5
+        },
+        {
+            "name": "Proxmox",
+            "level": 4
+        },
+        {
+            "name": "Docker",
+            "level": 4
+        },
+        {
+            "name": "Kubernetes",
+            "level": 3
+        },
+        {
+            "name": "LXC",
+            "level": 3
+        },
+        {
+            "name": "Bash",
+            "level": 4
+        },
+        {
+            "name": "Ansible",
+            "level": 3
+        },
+        {
+            "name": "GitHub Actions",
+            "level": 3
+        },
+        {
+            "name": "Prometheus & Grafana",
+            "level": 3
+        },
+        {
+            "name": "AWS",
+            "level": 2
+        },
+        {
+            "name": "Networking",
+            "level": 3
+        },
+        {
+            "name": "Python",
+            "level": 3
+        },
+        {
+            "name": "PHP Laravel",
+            "level": 4
+        },
+        {
+            "name": "C",
+            "level": 3
+        },
+        {
+            "name": "JavaScript",
+            "level": 3
+        },
+        {
+            "name": "Vue.js",
+            "level": 5
+        },
+        {
+            "name": "HTML/CSS",
+            "level": 4
+        }
+    ],
+    "certifications": [
+        {
+            "name": "IBM DevOps and Software Engineering",
+            "issuer": "coursera.org",
+            "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/SLTF7H3YZIHI"
+        },
+        {
+            "name": "AWS Cloud Practitioner Essentials",
+            "issuer": "coursera.org",
+            "url": "https://www.coursera.org/account/accomplishments/certificate/5Z4IE73GFWGI"
+        },
+        {
+            "name": "Certified Kubernetes Administrator (CKA)",
+            "issuer": "coursera.org",
+            "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/PNQVM91J7MKZ"
+        },
+        {
+            "name": "LPIC-1 Linux Administrator 102-500",
+            "issuer": "coursera.org",
+            "url": "https://www.coursera.org/account/accomplishments/certificate/BI7HQLY4YRTM"
+        },
+        {
+            "name": "LPIC-1 Linux Administrator 101-500",
+            "issuer": "coursera.org",
+            "url": "https://www.coursera.org/account/accomplishments/certificate/59NWCPLN7THJ"
+        },
+        {
+            "name": "Scrum Master Certification",
+            "issuer": "coursera.org",
+            "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/LECR2ZC3EKXH"
+        },
+        {
+            "name": "Database systems Specialization",
+            "issuer": "coursera.org",
+            "description": "Relational database systems, Business Intelligence and DataWarehousing, NoSQL systems, Designing data-intensive applications",
+            "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/SYXS4VPHEPJ6"
+        },
+        {
+            "name": "Python for Everybody",
+            "issuer": "coursera.org",
+            "description": "Python for Everybody, Python Data Structures, Using Python to Access Web Data, Using Databases with Python",
+            "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/BTV29R5SY9XE"
+        },
+        {
+            "name": "Introduction to Cloud Identity (Google Cloud Training)",
+            "issuer": "coursera.org",
+            "description": "Introduction to Cloud Identity, Google Cloud Platform Fundamentals: Core Infrastructure, Essential Cloud Infrastructure: Foundation",
+            "url": "https://www.coursera.org/account/accomplishments/certificate/7SGN6VL9QHLB"
+        },
+        {
+            "name": "Business Intelligence fundamentals",
+            "issuer": "simplilearn.org",
+            "description": "Introduction to Business Intelligence, Data Warehousing and OLAP, Data Mining, Data Visualization",
+            "url": "https://simpli-web.app.link/e/97xfcNo9Rwb"
+        },
+        {
+            "name": "Getting started with Docker",
+            "issuer": "simplilearn.org",
+            "description": "Introduction to Docker, Docker Installation and Configuration, Docker Commands, Docker Networking",
+            "url": "https://simpli-web.app.link/e/l4BZNchbsDb"
+        },
+        {
+            "name": "Introduction to DevOps",
+            "issuer": "simplilearn.org",
+            "description": "Introduction to DevOps, DevOps Tools, Continuous Integration and Continuous Deployment, DevOps Security",
+            "url": "https://simpli-web.app.link/e/7ZbZQ9o9Rwb"
+        },
+        {
+            "name": "Introduction to AWS",
+            "issuer": "simplilearn.org",
+            "description": "Introduction to AWS, AWS Management Console, AWS Storage Services, AWS Compute Services",
+            "url": "https://simpli-web.app.link/e/7ZbZQ9o9Rwb"
+        }
+    ]
+}

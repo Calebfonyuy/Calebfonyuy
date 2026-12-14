@@ -1,0 +1,14 @@
+{
+    "name": "calebfonyuy/portfolio",
+    "description": "Personal portfolio site (PHP, rendered from JSON data files).",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "config": {
+        "platform": { "php": "7.4.33" },
+        "optimize-autoloader": true
+    }
+}

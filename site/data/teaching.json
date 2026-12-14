@@ -1,0 +1,16 @@
+[
+    {
+        "title": "Introduction to Live migration",
+        "institution": "National Advanced School of Engineering",
+        "location": "Yaounde, Cameroon",
+        "date": "2021-12",
+        "description": "Taught the basics live migration of virtual machines to undergraduate students."
+    },
+    {
+        "title": "Live Migration of Virtual Machines",
+        "institution": "ENS Lyon",
+        "location": "Lyon, France",
+        "date": "2024-10-09",
+        "description": "Taught the basics live migration of virtual machines to undergraduate students. The class included a practical session to present the challenges faced by this procedure in heterogeneous environments."
+    }
+]

@@ -1,0 +1,28 @@
+[
+    {
+        "title": "Everything You Need to Know About Virtual Machine Live Migration Between Heterogeneous Processors",
+        "authors": [
+            "Kenta Ishiguro",
+            "Caleb Fonyuy-Asheri",
+            "Elouan Barraud",
+            "Renaud Lachaize",
+            "Yérom-David Bromberg",
+            "Alain Tchana"
+        ],
+        "venue": "EuroSys 2026",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767295.3803609"
+    },
+    {
+        "title": "TGVM: Live Migration of Virtual Machines on Heterogenous Same ISA Processors",
+        "authors": [
+            "Caleb Fonyuy-Asheri",
+            "Djob Mvondo",
+            "Fred Fabo Onanina",
+            "Alain Tchana"
+        ],
+        "venue": "SPMA 2022",
+        "year": 2022,
+        "url": "https://drive.google.com/file/d/1eXi8kBIA19SA-d2WMRATj6IK9nR17rhj/view"
+    }
+]

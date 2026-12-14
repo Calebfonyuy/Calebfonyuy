@@ -1,24 +1,21 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# Dependencies
+site/vendor/
 
-node_modules
-dist
-dist-ssr
-*.local
+# Secrets and runtime data on the host
+site/private/.env
+site/private/logs/*
+!site/private/logs/.gitkeep
+site/private/cache/
+site/private/keys/
+site/private/ratelimit/
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# Editors / OS
+.idea/
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+*.swp
+
+# Legacy app build artefacts
+legacy/frontend/node_modules/
+legacy/frontend/dist/
+legacy/api/vendor/
+legacy/api/.env

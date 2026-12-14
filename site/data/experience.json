@@ -1,0 +1,154 @@
+[
+    {
+        "title": "Doctoral Researcher in Systems and Virtualization",
+        "organization": "INRIA, University of Rennes",
+        "location": "Rennes, France",
+        "employment_type": "Full-time",
+        "start": "2024-02",
+        "end": "present",
+        "description": "Researching live migration of virtual machines on heterogeneous processors.",
+        "details": [
+            {
+                "label": "Technologies",
+                "value": "Xen, Linux, Python, Bash, Ansible, Git"
+            },
+            {
+                "label": "Main Activities",
+                "value": "In-depth study of processors and processor-software interfaces (ISA, CPUID, MSR, etc.), development of infrastructure-as-code automation tools, application performance evaluation, supervision of engineering and research interns, scientific writing"
+            }
+        ]
+    },
+    {
+        "title": "Web Developer",
+        "organization": "Yadiko",
+        "location": "Yaounde, Cameroon",
+        "employment_type": "Part-time",
+        "start": "2023-09",
+        "end": "2024-05",
+        "description": "Developing and maintaining the Yadiko platform.",
+        "details": [
+            {
+                "label": "Technologies",
+                "value": "PHP, Laravel, MySQL"
+            },
+            {
+                "label": "Technical Tasks",
+                "value": "Deployment, Database administration, Backend development"
+            }
+        ]
+    },
+    {
+        "title": "Technical Lead",
+        "organization": "IT Solutions and Advisory",
+        "location": "Yaounde, Cameroon",
+        "employment_type": "Full-time",
+        "start": "2023-04",
+        "end": "2023-09",
+        "description": "Leading a team of developers to deliver high-quality software solutions.",
+        "details": [
+            {
+                "label": "Technologies",
+                "value": "PHP, Laravel, Bash, Supervisor, Linux"
+            },
+            {
+                "label": "Collaboration Tools",
+                "value": "Azure, Azure DevOps"
+            },
+            {
+                "label": "Technical Tasks",
+                "value": "Project management, Deployment, System administration, Backend development"
+            },
+            {
+                "label": "Management Tasks",
+                "value": "Team management, Intern supervision, Client communication"
+            }
+        ]
+    },
+    {
+        "title": "Research Engineer",
+        "organization": "OFTY Cameroun",
+        "location": "Yaounde, Cameroon",
+        "employment_type": "Full-time",
+        "start": "2021-11",
+        "end": "2022-12",
+        "description": "Study and formalization of the Xen live migration algorithm.",
+        "details": [
+            {
+                "label": "Technologies",
+                "value": "Xen, Unikraft, Linux, C, Python"
+            },
+            {
+                "label": "Supervisors",
+                "value": "Prof. Alain Tchana and Dr. Djob Mvondo"
+            }
+        ]
+    },
+    {
+        "title": "Research Intern",
+        "organization": "LIP Lyon and LIG Grenoble",
+        "location": "Grenoble, France",
+        "employment_type": "Full-time",
+        "start": "2021-03",
+        "end": "2021-09",
+        "description": "Design and proof of a group membership protocol for open, Byzantine fault-tolerant blockchains.",
+        "details": [
+            {
+                "label": "Domain",
+                "value": "Distributed Systems and Blockchain"
+            },
+            {
+                "label": "Technologies",
+                "value": "Rust, Python, Grid'5000"
+            },
+            {
+                "label": "Supervisors",
+                "value": "Prof. Alain Tchana and Prof. Vivien Quema"
+            }
+        ]
+    },
+    {
+        "title": "Technical Lead",
+        "organization": "Eden Engineering",
+        "location": "Yaounde, Cameroon",
+        "employment_type": "Part-time",
+        "start": "2020-11",
+        "end": "2021-10",
+        "description": "Led the design of SIGELAM v5.0, a management software for medical analysis laboratories.",
+        "details": [
+            {
+                "label": "Activities",
+                "value": "Design of SIGELAM v5.0, Developer recruitment, On-site technical interventions with clients, Code review"
+            }
+        ]
+    },
+    {
+        "title": "Computer Engineering Intern",
+        "organization": "Eden Engineering",
+        "location": "Yaounde, Cameroon",
+        "employment_type": "Internship",
+        "start": "2020-08",
+        "end": "2020-09",
+        "description": "Developed and deployed a communication interface between clinical analysers and SIGELAM.",
+        "details": [
+            {
+                "label": "Technologies",
+                "value": "Linux, Python, ASTM protocol, PHP"
+            }
+        ]
+    },
+    {
+        "title": "IT Intern",
+        "organization": "Eden Engineering",
+        "location": "Yaounde, Cameroon",
+        "employment_type": "Internship",
+        "start": "2019-06",
+        "end": "2020-07",
+        "description": "Design and development of SIGELAM v4 and improvement of GELAM v3.0.",
+        "details": [
+            {
+                "label": "Technologies",
+                "value": "PHP, Laravel, PostgreSQL, PL/pgSQL, Linux"
+            }
+        ]
+    }
+]

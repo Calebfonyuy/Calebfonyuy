@@ -1,0 +1,42 @@
+# Portfolio site — upload the contents of site/ into public_html/.
+
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+AddDefaultCharset utf-8
+AddType application/manifest+json .webmanifest
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Pass the Authorization header to PHP on CGI/FastCGI hosts (needed by /stats).
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Never serve internals directly.
+    RewriteRule (^|/)\.(?!well-known/) - [F,L]
+    RewriteRule ^(app|data|private|vendor)(/|$) - [F,L]
+    RewriteRule ^(composer\.(json|lock)|README\.md)$ - [F,L]
+
+    # Static files are served by Apache directly (not logged).
+    RewriteRule ^index\.php$ - [L]
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^(assets/|favicon\.ico$|site\.webmanifest$) - [L]
+
+    # Everything else goes through the front controller (rendered + logged).
+    RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+    ErrorDocument 404 /index.php
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js|png|jpe?g|webp|avif|svg|ico|woff2?)$">
+        Header set Cache-Control "public, max-age=604800"
+        Header set X-Content-Type-Options "nosniff"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/markdown application/json application/javascript application/xml
+</IfModule>

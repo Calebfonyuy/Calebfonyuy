@@ -1,0 +1,129 @@
+[
+    {
+        "name": "SaintAugustin",
+        "start": "2026-03",
+        "end": "present",
+        "technologies": [
+            "PostgreSQL",
+            "Laravel",
+            "Vue.js",
+            "Kubernetes",
+            "Docker Compose",
+            "AWS S3",
+            "GitHub Actions",
+            "Docker Hub"
+        ],
+        "description": "An application for managing songs and songbooks for music groups, built and deployed with a CI/CD pipeline (GitHub Actions, Docker Hub).",
+        "url": "https://github.com/Calebfonyuy/saint-augustin",
+        "tasks": []
+    },
+    {
+        "name": "Ash Homelab",
+        "start": "2025-09",
+        "end": "2026-11",
+        "technologies": [
+            "Xen",
+            "Proxmox",
+            "KVM",
+            "LXC",
+            "Kubernetes",
+            "Docker",
+            "Prometheus",
+            "Grafana",
+            "Uptime Kuma",
+            "Pi-hole",
+            "Step-CA",
+            "WireGuard"
+        ],
+        "description": "A personal project to build an environment for experimenting with infrastructure management and DevOps tooling.",
+        "tasks": [
+            "Virtualization: Xen, Proxmox (KVM, LXC)",
+            "Monitoring: Prometheus, Grafana, Uptime Kuma",
+            "Networking: Pi-hole, Step-CA (SSL certificates)",
+            "Containers: Kubernetes, Docker, LXC",
+            "VPN: self-hosted WireGuard"
+        ]
+    },
+    {
+        "name": "PATRICE",
+        "start": "2024-08",
+        "end": "2025-01",
+        "technologies": [
+            "Python",
+            "Dash",
+            "Windows"
+        ],
+        "description": "An application for automatic processing of reports, built for the Management and Control Department (DPCG) of the Autonomous Port of Kribi, Cameroon.",
+        "tasks": [
+            "Role: Information systems architecture consultant"
+        ]
+    },
+    {
+        "name": "DigiMarket",
+        "start": "2022-08",
+        "end": "2022-09",
+        "technologies": [
+            "Laravel",
+            "Vue.js",
+            "MySQL",
+            "Swagger"
+        ],
+        "description": "DigiMarket is a personal product, a software for management of restaurants and lounges. It provides for centralised management of multiple sites. It integrates creation and editing of orders and receipts as well as financial statistics and stock management.",
+        "tasks": []
+    },
+    {
+        "name": "Qcow2 Disk Monitoring Tool",
+        "start": "2020-11",
+        "end": "2021-01",
+        "technologies": [
+            "KVM",
+            "QEMU",
+            "C",
+            "Python",
+            "Ubuntu 20.04"
+        ],
+        "description": "Academic project at the National Advanced School of Engineering: design and implementation of a monitoring tool for virtual machines managed by QEMU, detecting the depth of clusters in qcow2 disks and the frequency of read-write operations on these disks.",
+        "tasks": [
+            "Main challenge: understanding the QEMU environment well enough to work with its source code and the other resources provided for the project"
+        ]
+    },
+    {
+        "name": "360SAMS",
+        "start": "2020-09",
+        "end": "2020-12",
+        "technologies": [
+            "Laravel",
+            "PostgreSQL",
+            "Angular 10",
+            "Linux"
+        ],
+        "description": "An application for managing primary schools in the Cameroonian education system.",
+        "tasks": []
+    },
+    {
+        "name": "Class Projects (Project Lead)",
+        "start": "2020-11",
+        "end": "2021-01",
+        "technologies": [
+            "Scrum"
+        ],
+        "description": "Project lead for whole-class projects at the National Advanced School of Engineering, run with the Scrum methodology.",
+        "tasks": [
+            "E-commerce project: a website supporting B2C, B2B and C2C e-commerce",
+            "Synthesis project: an intelligent web browser, applying knowledge from several courses"
+        ]
+    },
+    {
+        "name": "Communication interface between Clinical Equipment and SIGELAM",
+        "start": "2020-08",
+        "end": "2020-09",
+        "technologies": [
+            "Python-FTP",
+            "Python-astm",
+            "Python-xml",
+            "Postgresql"
+        ],
+        "description": "Conception and implementation of a means of information exchange between clinical equipment and SIGELAM. The project was aimed at connecting analysers to the information system of the laboratory to provide for result forwarding from the analyser to the information system of the laboratory.",
+        "tasks": []
+    }
+]

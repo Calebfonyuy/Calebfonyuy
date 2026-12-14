@@ -1,0 +1,18 @@
+[
+    {
+        "title": "IAounde Seminar",
+        "role": "Student Volunteer",
+        "location": "Yaounde, Cameroon",
+        "url": "https://iaounde.sciencesconf.org",
+        "start": "2022-01-31",
+        "end": "2022-02-02"
+    },
+    {
+        "title": "Unikraft Lyon Hackathon",
+        "role": "OFTY Representative",
+        "location": "ENS Lyon, France",
+        "url": "https://unikraft.org/community/hackathons/2022-05-lyon/",
+        "start": "2022-05-14",
+        "end": "2022-05-15"
+    }
+]
